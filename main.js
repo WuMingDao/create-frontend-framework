@@ -1,8 +1,8 @@
 import { init } from "./framework";
-import { div } from "./framework/element";
+import { App } from "./src/App";
 
 const firstName = "Marvin";
 const lastName = "Frachet";
 
-init("#root", div`Hello ${firstName} ${lastName}`);
+init("#root", App({ firstName, lastName }));
 // init("#app", p`Hello ${firstName} ${lastName}`); works as simply as moving div to p
