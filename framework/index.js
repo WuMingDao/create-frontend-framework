@@ -1,8 +1,8 @@
-export const init = (selector, component) => {
-  const app = document.querySelector(selector);
-  const newElement = document.createElement(component.type);
-  const newTextContent = document.createTextNode(component.template);
+export function init(container, component) {
+  const dom = document.getElementById(container);
+  const app = document.createElement(component.type);
+  const textNode = document.createTextNode(component.template);
 
-  newElement.append(newTextContent);
-  app.append(newElement);
-};
+  app.append(textNode);
+  dom.append(app);
+}
